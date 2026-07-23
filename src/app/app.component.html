@@ -1,0 +1,43 @@
+<div class="application">
+  <header class="panel">
+    <div>
+      <h1>Smart Office Blind Demo</h1>
+      <p>Angular · Three.js · Go WebSocket API</p>
+    </div>
+
+    <div
+      class="connection"
+      [class.online]="connected()"
+    >
+      <span></span>
+
+      {{
+        connected()
+          ? 'Go API connected'
+          : 'Connecting to Go API'
+      }}
+    </div>
+  </header>
+
+  <main
+    #sceneContainer
+    class="scene"
+  ></main>
+
+  <aside class="status-card">
+    @for (
+      position of targetPositions();
+      track $index
+    ) {
+      <div>
+        <strong>
+          Window {{ $index + 1 }}
+        </strong>
+
+        <span>
+          Target: {{ position }}%
+        </span>
+      </div>
+    }
+  </aside>
+</div>

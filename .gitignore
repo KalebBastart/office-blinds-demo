@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Angular build output
+dist/
+
+# Angular cache
+.angular/
+
+# Environment files
+src/environments/*.ts
+
+# Logs
+*.log
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
